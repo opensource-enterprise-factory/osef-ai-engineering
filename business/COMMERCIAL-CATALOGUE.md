@@ -50,3 +50,7 @@
 - [ ] Livrables, exclusions et acceptation décrits
 - [ ] Clauses de confidentialité, responsabilité, sécurité et sortie revues
 - [ ] Capacité d'exploitation et SLA vérifiés ; sinon prestation limitée au pilote
+
+
+## Spécialisations du 28 novembre 2026
+Voir [dossier unique de prestations, coûts, marges, SLA et acquisition](AI-SPECIALISATIONS-20261128.md) : Enterprise Knowledge Graph AI (offre 1), MCP Vulnerability Management (offre 3), Edge AI Engineering (offre 2). Aucun nouveau doublon de famille ; montants candidats soumis à #33.
