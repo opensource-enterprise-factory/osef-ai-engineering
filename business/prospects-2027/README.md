@@ -508,3 +508,7 @@ A/P1 : signal IA explicite ou offre ICT IA documentée (4 comptes) ; B/P2 : tran
 
 ## Plan de qualification
 Semaine 1 : vérifier 7 comptes A/B, sources et décision d'achat. Semaines 2–4 : qualifier 15 comptes C par publication officielle spécifique, pas par simple présence au registre. Pour tout compte : problème mesurable, sponsor, budget, droits données, échéance, exigences sécurité, procédure achat et capacité OSEF. Ne déplacer vers pipeline commercial qu'après validation et consentement le cas échéant. Cibles du business plan : 69 entretiens et 21 propositions annuelles, non acquis. Liens : [business plan #56](https://github.com/opensource-enterprise-factory/osef-ai-engineering/pull/56), [offres #55](https://github.com/opensource-enterprise-factory/osef-ai-engineering/pull/55), [acquisition #32](https://github.com/opensource-enterprise-factory/osef-ai-engineering/issues/32). Aucun prospect contacté. Sources réglementaires historiques : BEAC fin 2023 (capture indisponible) et BCEAO fin 2024 ; les dates ne prouvent pas activité actuelle. Les 43 fiches C ne constituent pas 43 besoins IA documentés.
+
+
+## Mise à jour — requalification du 29 novembre 2026
+Le classement initial ci-dessus est historique. La version courante est [REQUALIFICATION-20261129.md](REQUALIFICATION-20261129.md) et [prospects.csv](prospects.csv) : 8 P1, 26 P2, 16 P3 ; 40 sources spécifiques enrichies, 10 sans nouvelle preuve exploitable. Aucun contact. Les documents PDF indexés restent à vérifier visuellement.
