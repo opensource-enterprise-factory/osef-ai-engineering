@@ -86,3 +86,17 @@ Revue hebdo ventes (#32), mensuelle trésorerie/capacité (#33), trimestrielle p
 
 ## Reproduction
 `python3 model.py` depuis ce dossier génère trois CSV à partir de assumptions.json. Les CSV livrés contiennent chaque mois, CA, coûts, jours, capacité, surplus, MRR, cash, investissements et résultat. Les chiffres arrondis sont de présentation. Modèle non audité ; actualiser avec coûts, capacité et pipeline réels avant décisions.
+
+## Stress tests du scénario central
+Hypothèses alternatives calculées, volumes fractionnaires uniquement dans la sensibilité proportionnelle (pas un planning contractuel). Réserve cible = 3,8 M (deux mois de fixes). Apport supplémentaire = max(0, réserve - cash minimum).
+
+| Cas | CA | Résultat op. | Cash min | Cash fin | Apport supplémentaire pour réserve |
+|---|---:|---:|---:|---:|---:|
+| Base | 84.000 | 21.870 | 4.120 | 28.970 | 0.000 |
+| Encaissement intégral M+2 | 84.000 | 21.870 | -5.627 | 4.870 | 9.427 |
+| Encaissement intégral M+3 | 84.000 | 21.870 | -11.960 | -1.630 | 15.760 |
+| Coût jour +25% | 84.000 | 14.230 | 3.285 | 21.330 | 0.515 |
+| Volume -30% (approximation proportionnelle) | 58.800 | 8.469 | 3.689 | 16.289 | 0.111 |
+| M+2 et coût jour +25% | 84.000 | 14.230 | -9.690 | -2.770 | 13.490 |
+
+Contrôle : les CSV ont été calculés par une implémentation JavaScript de la logique publiée ; le script Python fourni n'a pas été exécuté dans cet environnement. Reproduction Python et validation finance requises.
