@@ -32,3 +32,9 @@ Chaque lab doit fournir : objectifs, prérequis matériels, versions, licences, 
 | [Hugging Face / OpenRouter](../watch/2026/11/AI-WATCH-20261122-03.md) | Scénarios de routage ajoutés à l'existant | [AI-LAB-012 #16](https://github.com/opensource-enterprise-factory/osef-ai-engineering/issues/16) | À réaliser |
 
 **Aucun résultat expérimental n'est encore affirmé.** Les nouveaux sujets enrichissent les labs déjà ouverts, sauf Speech AI qui constitue un banc d'essai distinct.
+
+
+## Extensions WATCH — rattrapage du 30 décembre 2026
+
+- [Matrice de couverture et backlog](watch-backfill-20261230.md) : 40 fiches, 37 rattachées à sept Labs existants, trois études sans nouveau Lab ; 39 JP nets indicatifs d'extensions techniques, hors études, attente et matériel.
+- Statut : **PROPOSÉ / NOT_RUN**, sous réserve de validation éditoriale [PR #63](https://github.com/opensource-enterprise-factory/osef-ai-engineering/pull/63), audit des versions/licences et recette. Aucun jalon existant n'est remplacé.
