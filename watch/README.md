@@ -33,3 +33,8 @@ Ces fiches distinguent annonces officielles, propositions OSEF et résultats d'e
 - [AI-WATCH-20261122-03 — Hugging Face / OpenRouter : routage et souveraineté](2026/11/AI-WATCH-20261122-03.md) → AI-006, AI-BIZ-001, AI-LAB-012
 
 Les fiches distinguent les sources primaires, les annonces des éditeurs, les travaux upstream non fusionnés, et les hypothèses OSEF non testées.
+
+
+## Rattrapage éditorial — 30 décembre 2026
+- [Journal quotidien, index des fiches et sources](2026/12/RATTRAPAGE-20261230.md) : audit du 21 novembre au 30 décembre, 40 fiches reconstituées sur 16 dates de décembre, 15 dates antérieures sans fiche éditoriale distincte. Les rapports originaux n'ont pas été intégralement récupérés ; les réserves de source, licence et révision sont signalées.
+- Les fiches proposées sont à relire humainement ; elles ne constituent pas des résultats de recette ni une validation des licences aux révisions précises. Les éditions déjà présentes sont conservées.
